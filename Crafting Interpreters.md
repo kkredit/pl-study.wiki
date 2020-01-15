@@ -1,4 +1,5 @@
-Notes on Robert Nystrom's [Crafting Interpreters](http://craftinginterpreters.com/).
+Notes on Robert Nystrom's [Crafting Interpreters](http://craftinginterpreters.com/)
+([source](https://github.com/munificent/craftinginterpreters)).
 
 ## Chapter 1: Introduction
 
@@ -42,3 +43,29 @@ Notes on Robert Nystrom's [Crafting Interpreters](http://craftinginterpreters.co
 ## Chapter 3: The Lox Language
 
 [Link](http://craftinginterpreters.com/the-lox-language.html)
+
+- Lox...
+  - Has C-like syntax
+  - Is fairly small
+  - Is dynamically typed
+  - Garbage collected
+  - Has features:
+    - Data types (represent a value): Boolean, Number (double), String, and Nil
+    - Expressions (produce a value): arithmetic, comparison, logical operations, and grouping
+    - Statements (produce an effect)
+    - Variables (store values)
+    - Control flow (traverse statements)
+    - Functions (group statements): functions are first class and support closures; declarations are
+        statements
+    - Classes (group data and functions):
+      - True classes instead of prototypes
+      - Dynamic addition of fields and methods
+      - Single-inheritance
+    - Standard library (implement basic functions): only `print` and `clock()`!
+- Defintions
+  - Argument: value passed to a function; a function call has an argument list
+  - Parameter: variable storing an argument; a function declaration has a parameter list
+
+## Chapter 4: Scanning
+
+[Link](http://craftinginterpreters.com/scanning.html)
