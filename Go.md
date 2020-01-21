@@ -19,3 +19,14 @@ an interpreter.
 - Declared or inferred
 - Context dependent for `const`s
 - Discernable at runtime via `someVar.(type)`
+- Supports "blank identifiers" `_` to ignore types and return values
+
+## Functions
+
+- `return` is mandatory; expressions != statements
+- May have multiple return values
+- May have variadic arguments
+- Are first class objects
+  - May be anonymous
+  - May form closures
+- Supports recursion
