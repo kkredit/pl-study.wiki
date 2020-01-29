@@ -62,6 +62,13 @@ Notes and lessons from the Go programming language.
   - Side note: I wonder how error handling can be made to look good, as in C
         [here](https://github.com/kkredit/z_check)
 
+## Tooling
+
+- Default formatting tool, `gofmt`
+- Fails to compile be default with unused variables and packages
+- Library support is good, but missing some things I really expect
+  - Why no `pop()` from slices?
+
 ## Feel
 
 Initial thoughts: feels like C with a lot of the annoying things taken out. Though it still has
