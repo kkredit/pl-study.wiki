@@ -13,6 +13,8 @@ Notes and lessons from the Haskell programming language.
 - Static
 - Strong
 - Inferred
+  - Can determine in GHCi with `:t var`
+  - Can specify for variables and funcitons with `expression :: Type`
 - Lists
   - Dynamic
   - Strings are lists of chars
@@ -42,21 +44,57 @@ Notes and lessons from the Haskell programming language.
 - Syntax is `funcName arg1 arg2`
 - Definition is `funcName arg1 arg2 = ...`
 - Function types can also be inferred
-- Functions may operaton on typeclasses, so may be generic
+- Functions may operate on on typeclasses, so may be generic
+- Recursion
+  - Important to programming in Haskell
+  - Fits will with pattern matching and guards
+  - Also well suited to lazy evaluation--can recur infinitely without issue, as the runtime will
+      only execute as much as is needed
+  - Leads to concise, elegant solutions
+
+### Syntax in Functions
+
+- Pattern matching
+  - Offer multiple function implementations based on a patter, and the runtime (or compiler, when
+      possible?) will select the first matching definition
+  - Allows for elegant recursion, lack of reliance on if-then-elses
+  - Can be used to look into data structures
+    ```haskell
+    addVectors :: (Num a) => (a, a) -> (a, a) -> (a, a)
+    addVectors (x1, y1) (x2, y2) = (x1 + x2, y1 + y2)
+    ```
+- Guards
+  - Similar to pattern matching, but checks for conditions, not patterns
+  - End with `otherwise` case
+  - Can specify pattern-local (guard-set-global) names using `where`
+  - Can specify gaurd-local names using `let name = ... in ...`
+    - `let`s can actually be used anywhere
+- Case statements
+  - Pattern matching can be used anywhere (not just at the function-definition level)
 
 ### Typeclasses
 
+- Similar to "interfaces"
 - Types can belong to a class if they implement all the methods required for that class
 
 ### Error Handling
+
+- The runtime can generate exceptions
+- Errors generated with `error "Explanation"`
 
 ## Cool Things
 
 - Ranges: interpolated lists
 - List comprehensions: generated lists using a generator function, bindings, and predicates
+- "You do computations in Haskell by declaring what something is instead of declaring how you get
+    it."
 
 ## Tooling
 
 - Install process is trivial on Ubuntu
+- Haskell "stack" seems to be the package manager for Haskell modules
+  - Install process is broken! [link](https://docs.haskellstack.org/en/stable/install_and_upgrade/)
 
 ## Feel
+
+Really cool. I love the support of the type system. It feels robust.
