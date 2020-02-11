@@ -4,6 +4,8 @@ Other reading resources:
 
 - [A key paper in language development](https://homepages.inf.ed.ac.uk/wadler/papers/papers-we-love/landin-next-700.pdf)
 - [On complexity](http://wiki.c2.com/?WaterbedTheory)
+- [Haskell vs. Go vs. OCaml](https://pl-rants.net/posts/haskell-vs-go-vs-ocaml-vs/)
+- [Wikipedia: Programming Language Comparisons](https://en.wikipedia.org/wiki/Comparison_of_programming_languages)
 
 ## Learn X in Y Minutes
 
@@ -12,6 +14,17 @@ Other reading resources:
 - [Rust](https://learnxinyminutes.com/docs/rust/)
 - [Clojure](https://learnxinyminutes.com/docs/clojure/)
 - [Clojure Macros](https://learnxinyminutes.com/docs/clojure-macros/)
+
+## Podcasts
+
+### Series
+
+- [CoRecursive](https://corecursive.com/)
+- [New Rustacean](https://newrustacean.com/) -- haven't listened to yet
+
+### Episodes
+
+- [Bjarne Stroustrup: C++](https://lexfridman.com/bjarne-stroustrup/) -- lots of general PL talk
 
 ## Go
 
