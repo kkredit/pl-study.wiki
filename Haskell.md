@@ -51,6 +51,12 @@ Notes and lessons from the Haskell programming language.
   - Also well suited to lazy evaluation--can recur infinitely without issue, as the runtime will
       only execute as much as is needed
   - Leads to concise, elegant solutions
+- Partial application and currying make for quickly buildable and composable functions
+  - Hard to explain, see [here](http://learnyouahaskell.com/higher-order-functions)
+  - Maps, filters, and folds are extremely common and powerful applications
+- Lambdas `\` are anonymous functions defined inline
+- `$` is a function that applies functions; is right-associative
+- Functions are composed with `.`: `funcA . funcB arg` is the same as `funcA (funcB arg))`
 
 ### Syntax in Functions
 
@@ -97,4 +103,6 @@ Notes and lessons from the Haskell programming language.
 
 ## Feel
 
-Really cool. I love the support of the type system. It feels robust.
+Really cool. I love the support of the type system. It feels robust. Hard to read though; feels like
+you have to be at the level of the author in order to read the author's code (as opposed to Go,
+which is easy to understand even if you've never written it).
