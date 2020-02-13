@@ -31,3 +31,8 @@ Other reading resources:
 - [Interfaces in Go](https://jordanorelli.com/post/32665860244/how-to-use-interfaces-in-go)
 - [Error handling in Go](https://blog.golang.org/error-handling-and-go)
 - [Effective Go](https://golang.org/doc/effective_go.html)
+
+## Haskell
+
+- [Haskell in Production](http://www.stephendiehl.com/posts/production.html)
+
