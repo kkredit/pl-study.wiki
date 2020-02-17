@@ -25,6 +25,7 @@ Other reading resources:
 ### Episodes
 
 - [Bjarne Stroustrup: C++](https://lexfridman.com/bjarne-stroustrup/) -- lots of general PL talk
+- [Folds and Corecursion](https://corecursive.com/046-don-and-adam-folds/)
 
 ## Go
 
