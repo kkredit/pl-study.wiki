@@ -6,6 +6,7 @@ Other reading resources:
 - [On complexity](http://wiki.c2.com/?WaterbedTheory)
 - [Haskell vs. Go vs. OCaml](https://pl-rants.net/posts/haskell-vs-go-vs-ocaml-vs/)
 - [Wikipedia: Programming Language Comparisons](https://en.wikipedia.org/wiki/Comparison_of_programming_languages)
+- [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 
 ## Learn X in Y Minutes
 
