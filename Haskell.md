@@ -21,6 +21,17 @@ Notes and lessons from the Haskell programming language.
 - Tuples
   - Basically structs
   - A 'pair' is a 2-tuple
+- Has algebraic data types
+- Record syntax and `deriving` prevent the need for a lot of boilerplate code
+  - Getters and setters
+  - Basic operations -- print, compare, order, etc
+- Polymorhpism via type paramaters (e.g. how `Maybe` is a type constructor and `Nothing` is a
+    polymorphic data type)
+  - "Using type parameters is very beneficial, but only when using them makes sense. Usually we use
+      them when our data type would work regardless of the type of the value it then holds inside
+      it"
+- Types can be aliased (i.e. typedef'd) using `type`
+- Can be recursive
 
 ### Variables
 
@@ -88,6 +99,17 @@ Notes and lessons from the Haskell programming language.
 
 - The runtime can generate exceptions
 - Errors generated with `error "Explanation"`
+- Errors can are often communicated using the type constructor `Either`
+  - `someFunc :: Int -> Int -> Either String Int`
+  ```hs
+  lockerLookup :: Int -> LockerMap -> Either String Code
+  lockerLookup lockerNumber map =
+      case Map.lookup lockerNumber map of
+          Nothing -> Left $ "Locker number " ++ show lockerNumber ++ " doesn't exist!"
+          Just (state, code) -> if state /= Taken
+                                  then Right code
+                                  else Left $ "Locker " ++ show lockerNumber ++ " is already taken!"
+  ```
 
 ## Cool Things
 
@@ -106,4 +128,5 @@ Notes and lessons from the Haskell programming language.
 
 Really cool. I love the support of the type system. It feels robust. Hard to read though; feels like
 you have to be at the level of the author in order to read the author's code (as opposed to Go,
-which is easy to understand even if you've never written it).
+which is easy to understand even if you've never written it). You spend a lot of time getting your
+data types right.
