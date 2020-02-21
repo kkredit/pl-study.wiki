@@ -38,3 +38,7 @@ Other reading resources:
 
 - [Haskell in Production](http://www.stephendiehl.com/posts/production.html)
 
+## Rust
+
+- [Strings in Rust](https://fasterthanli.me/blog/2020/working-with-strings-in-rust/)
+
