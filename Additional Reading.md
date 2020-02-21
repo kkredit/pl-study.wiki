@@ -7,6 +7,7 @@ Other reading resources:
 - [Haskell vs. Go vs. OCaml](https://pl-rants.net/posts/haskell-vs-go-vs-ocaml-vs/)
 - [Wikipedia: Programming Language Comparisons](https://en.wikipedia.org/wiki/Comparison_of_programming_languages)
 - [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
+- [Functional Programming in Bash](https://github.com/ssledz/bash-fun)
 
 ## Learn X in Y Minutes
 
