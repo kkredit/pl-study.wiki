@@ -8,6 +8,7 @@ Other reading resources:
 - [Wikipedia: Programming Language Comparisons](https://en.wikipedia.org/wiki/Comparison_of_programming_languages)
 - [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 - [Functional Programming in Bash](https://github.com/ssledz/bash-fun)
+- [Lisp and Haskell](https://markkarpov.com/post/lisp-and-haskell.html)
 
 ## Learn X in Y Minutes
 
@@ -38,6 +39,7 @@ Other reading resources:
 ## Haskell
 
 - [Haskell in Production](http://www.stephendiehl.com/posts/production.html)
+- [Scripting with Haskell](https://www.youtube.com/watch?v=hMQtGzJFV_8)
 
 ## Rust
 
