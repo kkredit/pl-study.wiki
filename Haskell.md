@@ -32,8 +32,12 @@ Notes and lessons from the Haskell programming language.
       it"
 - Types can be aliased (i.e. typedef'd) using `type`
 - Can be recursive
+- Type "kind"s are like type types; they can also be curried
 
 ### Variables
+
+- Traditionally single characters, when feasible
+- Since data is immutable, you don't think of them as variables so much as symbols
 
 ## Structure and Control
 
@@ -94,6 +98,7 @@ Notes and lessons from the Haskell programming language.
 
 - Similar to "interfaces"
 - Types can belong to a class if they implement all the methods required for that class
+- Can be inhereted
 
 ### Error Handling
 
@@ -123,10 +128,24 @@ Notes and lessons from the Haskell programming language.
 - Install process is trivial on Ubuntu
 - Haskell "stack" seems to be the package manager for Haskell modules
   - Install process is broken! [link](https://docs.haskellstack.org/en/stable/install_and_upgrade/)
+- Debugging is not intuitive coming from imperitive languages, though `trace` is quite helpful
+  - Example:
+    ```haskell
+    myfun a b | trace ("myfun " ++ show a ++ " " ++ show b) False = undefined
+    myfun a b = ...
+    ```
+  - See [wiki page](https://wiki.haskell.org/Debugging)
 
 ## Feel
 
 Really cool. I love the support of the type system. It feels robust. Hard to read though; feels like
 you have to be at the level of the author in order to read the author's code (as opposed to Go,
 which is easy to understand even if you've never written it). You spend a lot of time getting your
-data types right.
+data types right. With curried functions, `where`s and `let`s, it's really easy to not repeat
+yourself.
+
+Writing a program in Haskell feels like taking a "Data Structures and Algorithms" class. You are
+forced to think extremely clearly about your data types and the computational patters you're using
+to manipulate them. There is value in being able to whip out an imperative program that says "do
+this and then that and then that," but there is also value in breaking a problem down to its core
+and encoding the problem in its fundamental patterns.
