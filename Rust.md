@@ -6,7 +6,7 @@ Notes and lessons from the Rust programming language.
 
 ### Data
 
-- _Imutable_ by default
+- _Immutable_ by default
 
 ### Types
 

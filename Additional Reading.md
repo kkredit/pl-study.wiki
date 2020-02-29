@@ -3,12 +3,14 @@ Other reading resources:
 ## Programming Languages
 
 - [A key paper in language development](https://homepages.inf.ed.ac.uk/wadler/papers/papers-we-love/landin-next-700.pdf)
-- [On complexity](http://wiki.c2.com/?WaterbedTheory)
+- [On complexity (Waterbed Theory)](http://wiki.c2.com/?WaterbedTheory)
 - [Haskell vs. Go vs. OCaml](https://pl-rants.net/posts/haskell-vs-go-vs-ocaml-vs/)
 - [Wikipedia: Programming Language Comparisons](https://en.wikipedia.org/wiki/Comparison_of_programming_languages)
 - [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 - [Functional Programming in Bash](https://github.com/ssledz/bash-fun)
 - [Lisp and Haskell](https://markkarpov.com/post/lisp-and-haskell.html)
+- [Flow Charts of Programming Constructs](https://www.progsbase.com/blog/flow-charts-of-programming-language-constructs/)
+- [Fearless Concurrency: Clojure, Rust, Pony, Erlang, and Dart](https://sites.google.com/a/athaydes.com/renato-athaydes/posts/fearlessconcurrencyhowclojurerustponyerlanganddartletyouachievethat)
 
 ## Learn X in Y Minutes
 
@@ -36,15 +38,19 @@ Other reading resources:
 - [Error handling in Go](https://blog.golang.org/error-handling-and-go)
 - [Effective Go](https://golang.org/doc/effective_go.html)
 - [Problems with Go](https://fasterthanli.me/blog/2020/i-want-off-mr-golangs-wild-ride/)
-  - Example of "Waterbed Theory"; Go is "simple", but this makes doing certain things complicated
-  - Rather reinforces that Go is meant for Unixy web services, and is awkward for other applications
+  - Example of ["Waterbed Theory"](http://wiki.c2.com/?WaterbedTheory). Go is "simple", but this
+    makes doing certain things complicated. Rather reinforces that Go is meant for Unix-y web
+    services, and is awkward for certain other applications.
 
 ## Haskell
 
 - [Haskell in Production](http://www.stephendiehl.com/posts/production.html)
 - [Scripting with Haskell](https://www.youtube.com/watch?v=hMQtGzJFV_8)
+- [Haskell-ish Web Languages: Elm and PureScript](https://www.slant.co/versus/380/389/~elm_vs_purescript)
 
 ## Rust
 
+- [The Book (documentation)](https://doc.rust-lang.org/book/)
 - [Strings in Rust](https://fasterthanli.me/blog/2020/working-with-strings-in-rust/)
-
+- [Allocations in Rust](https://speice.io/2019/02/understanding-allocations-in-rust.html)
+- [A Half-hour to Learn Rust](https://fasterthanli.me/blog/2020/a-half-hour-to-learn-rust/)
