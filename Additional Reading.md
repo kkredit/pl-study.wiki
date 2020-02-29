@@ -35,6 +35,9 @@ Other reading resources:
 - [Interfaces in Go](https://jordanorelli.com/post/32665860244/how-to-use-interfaces-in-go)
 - [Error handling in Go](https://blog.golang.org/error-handling-and-go)
 - [Effective Go](https://golang.org/doc/effective_go.html)
+- [Problems with Go](https://fasterthanli.me/blog/2020/i-want-off-mr-golangs-wild-ride/)
+  - Example of "Waterbed Theory"; Go is "simple", but this makes doing certain things complicated
+  - Rather reinforces that Go is meant for Unixy web services, and is awkward for other applications
 
 ## Haskell
 
