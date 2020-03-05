@@ -11,6 +11,7 @@ Other reading resources:
 - [Lisp and Haskell](https://markkarpov.com/post/lisp-and-haskell.html)
 - [Flow Charts of Programming Constructs](https://www.progsbase.com/blog/flow-charts-of-programming-language-constructs/)
 - [Fearless Concurrency: Clojure, Rust, Pony, Erlang, and Dart](https://sites.google.com/a/athaydes.com/renato-athaydes/posts/fearlessconcurrencyhowclojurerustponyerlanganddartletyouachievethat)
+- [Functional Thinking: IBM Blog Series](https://www.ibm.com/developerworks/java/library/j-ft5/index.html)
 
 ## Learn X in Y Minutes
 
@@ -41,12 +42,17 @@ Other reading resources:
   - Example of ["Waterbed Theory"](http://wiki.c2.com/?WaterbedTheory). Go is "simple", but this
     makes doing certain things complicated. Rather reinforces that Go is meant for Unix-y web
     services, and is awkward for certain other applications.
+- [Go Bug Causes Problems at LetsEncrypt](https://www.zdnet.com/article/lets-encrypt-to-revoke-3-million-certificates-on-march-4-due-to-bug/)
+  - The bug: [Github link](https://github.com/letsencrypt/boulder/commit/aa01f4d0eb9a871e5de097089e3278a966bed00b)
+  - Exhibits the danger of passing by reference. Since references are automatically referenced and
+      dereferenced, this type of bug is very easy to write.
 
 ## Haskell
 
 - [Haskell in Production](http://www.stephendiehl.com/posts/production.html)
 - [Scripting with Haskell](https://www.youtube.com/watch?v=hMQtGzJFV_8)
 - [Haskell-ish Web Languages: Elm and PureScript](https://www.slant.co/versus/380/389/~elm_vs_purescript)
+- [Writing Performant Functional Code](https://dzone.com/articles/high-performance-functional-programming-through-ef)
 
 ## Rust
 
