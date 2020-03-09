@@ -44,7 +44,7 @@ Notes and lessons from the Haskell programming language.
 ### Structure
 
 - Common patterns
-  - Write very small functions that compose toghether
+  - Write very small functions that compose together
   - Create sets and apply filters till have solution
 - Everything is a statement (where a 'statement' is that which returns something)
 - Modules have relatively strict, though logical file organization and naming patterns

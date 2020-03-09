@@ -32,6 +32,13 @@ Other reading resources:
 
 - [Bjarne Stroustrup: C++](https://lexfridman.com/bjarne-stroustrup/) -- lots of general PL talk
 - [Folds and Corecursion](https://corecursive.com/046-don-and-adam-folds/)
+- [Algebraic Domain Modelling using Functions With Debashish Ghosh](https://corecursive.com/005-algebraic-domain-modelling-using-functions-with-debashish-ghosh/)
+  - Focus on verbs and behavior instead of nouns; related behaviors go in one module (e.g. typeclass)
+  - Steps of domain modeling:
+    - Establish algebra of behaviors
+    - Refine the algebra
+    - Organize behaviors into modules
+    - Think of compositionality
 
 ## Go
 
