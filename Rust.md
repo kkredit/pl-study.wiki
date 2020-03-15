@@ -24,6 +24,7 @@ Notes and lessons from the Rust programming language.
   - Array: collections of the same type; size known at compile time; signature `[T]`; on stack
   - Slice: arrays, but size _not_ known at compile time; comprised of a pointer and a length;
     signature `&[T]`
+  - Vec: growable arrays allocated on the heap
 - Structs:
   - Tuple structs (basically named tuples)
   - "Classic C structs"
@@ -32,6 +33,9 @@ Notes and lessons from the Rust programming language.
   - Creates a type that can be any type of struct, and even a mix! Kind of like a big `Either`. See
     [here](https://doc.rust-lang.org/stable/rust-by-example/custom_types/enum.html)
 - Type aliases: `type Alias = OldTypeName;`
+  - UpperCamelCase or produce a warning
+  - Do _not_ provide type safety, as they're not new types
+- Conversion is done using `traits`
 
 ### Variables
 
@@ -42,12 +46,40 @@ Notes and lessons from the Rust programming language.
 - Shadowing is allowed
   - Can shadow in a lower scope
   - Can shadow in same scope by redeclaring with `let`, which can also change types
+- May be cast using `as`; C-like conventions, except fully defined
+- Holes `_` are allowed if you don't need to bind a variable
 
 ## Structure and Control
 
 ### Syntax
 
-- Uses semicolons (sadly to me)
+- Uses semicolons (sadly to me), but they have meaning
+- Expression + `;` = Statement (see
+  [here](https://doc.rust-lang.org/stable/rust-by-example/expression.html))
+  - Variables are assigned from expressions
+  - Blocks are expressions
+  - Variables can be assigned from blocks if the last statement in the block is not suppressed with
+    a semicolons
+  - Similarly, functions do not need an explicit return at the end, but can end with an expression
+- `if/else` conditions don't need `()`, and are expressions--so can be used directly in assignments
+- `loop`: infinite loops
+  - Standard `break` and `continue`
+  - Can also annotate loops with `'names` and break or continue from that named loop
+  - `break` can also "return" a value for the loop expression
+- `while`: standard
+- Ranges can be built using `1..5`; `1..=5` is inclusive
+- `for` uses 3 types of iterator (let's use `names` as an example vector):
+  - `names.iter()`: borrows each element along the way; `names` is still available for use after the
+    loop
+  - `names.into_iter()`: consumes the collection; `names` has been "moved"
+  - `names.iter_mut()`: mutable version of `.iter()`
+- Pattern matching using `match`
+  - Can be used like a C `switch`
+  - Can be used to de-structure tuples, enums, pointers, and structures
+  - Supports guards (yes!)
+  - Can bind the matched value using `@`
+- `if let`: lighter weight pattern matching often used to unwrap `Option`s and match `Enum` types
+- `while let`: while-version of if-let
 
 ### Execution
 
@@ -61,13 +93,22 @@ Notes and lessons from the Rust programming language.
 ### Error Handling
 
 - Forced by type system with `Maybe`s
+- `unsafe` code (see [here](https://doc.rust-lang.org/stable/rust-by-example/unsafe.html))
+  - Must put in `unsafe {}` blocks
+  - Limits scope of and makes explicit unsafe operations
+  - Operations include:
+    - dereferencing raw pointers
+    - calling functions or methods which are unsafe (including calling a function over FFI)
+    - accessing or modifying static mutable variables
+    - implementing unsafe traits
 
 ## Tooling
 
 - Installation process is simple
-- Compiler warnings:
+- Compiler warnings and errors:
   - Helpful, and has many sensible defaults (e.g. warnings for unused variables)
   - Handy built-in conventions (e.g. no warnings for vars starting with `_`)
+  - Enforces (or tries to enforce) complete pattern matching
 
 ## Feel
 
