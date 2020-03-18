@@ -36,6 +36,8 @@ Notes and lessons from the Rust programming language.
   - UpperCamelCase or produce a warning
   - Do _not_ provide type safety, as they're not new types
 - Conversion is done using `traits`
+- `!` is the divergent type; it matches all other types, but indicates that something does not
+    return
 
 ### Variables
 
@@ -87,8 +89,27 @@ Notes and lessons from the Rust programming language.
 
 - `return` is not mandatory; expressions == statements
 - Only one return value, but it can be a tuple
+- Declared with `fn`, signatures like `fn fn_name(var: type) -> returnType {}
+- `methods` are functions attached to objects; similar to Go; defined in `impl` blocks
+- Closures!
+  - Types inferred, var names must be specified
+  - Vars in `|var|`, brackets `{}` necessary only if only one expression
+  - Can have argument-less closures by `let closure = || expr;`
+  - Capture variables from enclosing scopes, so has borrowing implications
+  - _Any_ function can be used as an argument; inside the receiving function, it is a closure
+- Rust provides at least a few higher-order functions:
+  - Iterators can be lazy, giving a Haskell-ish feel (if not runtime behavior, thankfully)
+  - `map`, `filter`, `fold`, `take_while`
+  - See Rust's [iter documentation](https://doc.rust-lang.org/std/iter/index.html)
+  - Performance: they follow C++'s "zero overhead" principle (see
+      [here](https://doc.rust-lang.org/book/ch13-04-performance.html))
 
 ### Objects and Interfaces
+
+- `struct` objects may have `methods` attached, creating Go-like interfaces; see
+    [functions](#functions) section
+- `traits` are sets of methods than an object must implement in order to satisfy interfaces
+- Some traits can be [derived](https://doc.rust-lang.org/stable/rust-by-example/trait/derive.html)
 
 ### Error Handling
 
