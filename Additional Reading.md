@@ -60,6 +60,7 @@ Other reading resources:
 - [Scripting with Haskell](https://www.youtube.com/watch?v=hMQtGzJFV_8)
 - [Haskell-ish Web Languages: Elm and PureScript](https://www.slant.co/versus/380/389/~elm_vs_purescript)
 - [Writing Performant Functional Code](https://dzone.com/articles/high-performance-functional-programming-through-ef)
+- [Option (in Rust) vs Maybe (in Haskell)](https://notes.iveselov.info/cheatsheet-rust-option-vs-haskell-maybe)
 
 ## Rust
 
@@ -67,3 +68,4 @@ Other reading resources:
 - [Strings in Rust](https://fasterthanli.me/blog/2020/working-with-strings-in-rust/)
 - [Allocations in Rust](https://speice.io/2019/02/understanding-allocations-in-rust.html)
 - [A Half-hour to Learn Rust](https://fasterthanli.me/blog/2020/a-half-hour-to-learn-rust/)
+- [Option (in Rust) vs Maybe (in Haskell)](https://notes.iveselov.info/cheatsheet-rust-option-vs-haskell-maybe)

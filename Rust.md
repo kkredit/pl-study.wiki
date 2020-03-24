@@ -83,7 +83,13 @@ Notes and lessons from the Rust programming language.
 - `if let`: lighter weight pattern matching often used to unwrap `Option`s and match `Enum` types
 - `while let`: while-version of if-let
 
-### Execution
+### Macros
+
+- Highly capable macro system
+- C-like, but considerably more powerful since it uses type information instead of pure string
+    manipulation
+- Macros defined using `macro_rules! macro_name {}`
+- Examples [here](https://doc.rust-lang.org/stable/rust-by-example/macros.html)
 
 ### Functions
 
@@ -99,7 +105,7 @@ Notes and lessons from the Rust programming language.
   - _Any_ function can be used as an argument; inside the receiving function, it is a closure
 - Rust provides at least a few higher-order functions:
   - Iterators can be lazy, giving a Haskell-ish feel (if not runtime behavior, thankfully)
-  - `map`, `filter`, `fold`, `take_while`
+  - `map`, `filter`, `fold`, `take_while`, `for_each`
   - See Rust's [iter documentation](https://doc.rust-lang.org/std/iter/index.html)
   - Performance: they follow C++'s "zero overhead" principle (see
       [here](https://doc.rust-lang.org/book/ch13-04-performance.html))
@@ -130,8 +136,20 @@ Notes and lessons from the Rust programming language.
   - Helpful, and has many sensible defaults (e.g. warnings for unused variables)
   - Handy built-in conventions (e.g. no warnings for vars starting with `_`)
   - Enforces (or tries to enforce) complete pattern matching
+- Debugging
+  - Easy to setup by following this
+      [blog post](https://www.forrestthewoods.com/blog/how-to-debug-rust-with-visual-studio-code/)
+  - Must build with `rustc -g` option
 
 ## Feel
 
 Initial reaction: I expected to instantly find my next favorite language, but the syntax isn't very
 pretty.
+
+Later reaction: Rust feels strong and safe. You can appreciate the modern features such as its
+`Maybe`s, its approach to objects and types, and its light functional capabilities, all while
+appreciating its strong types, helpful compiler, and promises of memory safety. Parts of the syntax
+are undoubtedly ugly, and in this time I have not completed the learning curve. However, syntax gets
+uglier when you try to have an expressive language, and embedding complexity in the language itself
+means you don't have to work _around_ the language (c.f. [waterbed
+theory](http://wiki.c2.com/?WaterbedTheory)). I like Rust.
