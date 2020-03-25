@@ -69,3 +69,4 @@ Other reading resources:
 - [Allocations in Rust](https://speice.io/2019/02/understanding-allocations-in-rust.html)
 - [A Half-hour to Learn Rust](https://fasterthanli.me/blog/2020/a-half-hour-to-learn-rust/)
 - [Option (in Rust) vs Maybe (in Haskell)](https://notes.iveselov.info/cheatsheet-rust-option-vs-haskell-maybe)
+- [Secure Rust Guide](https://anssi-fr.github.io/rust-guide/)
