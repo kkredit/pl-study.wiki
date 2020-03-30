@@ -70,3 +70,11 @@ Other reading resources:
 - [A Half-hour to Learn Rust](https://fasterthanli.me/blog/2020/a-half-hour-to-learn-rust/)
 - [Option (in Rust) vs Maybe (in Haskell)](https://notes.iveselov.info/cheatsheet-rust-option-vs-haskell-maybe)
 - [Secure Rust Guide](https://anssi-fr.github.io/rust-guide/)
+- [App Architecture in Rust](https://dpc.pw/how-i-structure-my-apps-in-rust-and-other-languages)
+
+## Clojure
+
+- [Rationale for Design](https://clojure.org/about/rationale)
+- [Clojure Newbie Guide](https://www.clojurenewbieguide.com/)
+- [Clojure Made Simple (Video)](https://www.youtube.com/watch?v=VSdnJDO-xdg&feature=youtu.be)
+- [Simple build and run process](https://clojurebridge.org/community-docs/docs/getting-started/helloworld/)
