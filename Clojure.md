@@ -19,7 +19,18 @@ Notes and lessons from the Clojure programming language.
 
 ## Structure and Control
 
-### Execution
+### Execution and Control Flow
+
+- If
+  - `(if predicate br1 br2)`
+  - `if-let` binds the value of an expression to a variable if it's truthy
+  - `when` is like `if`, but doesn't have the falsey branch and is wrapped in a `do` block, unlike
+      `if`
+  - `when-let` is the `when` version of `if-let`
+- Case
+  - `case` uses pattern matching
+  - `cond` is like case, but uses tests
+  - Together, these are kind of like haskell's pattern matching and guards
 
 ### Functions
 
@@ -42,7 +53,8 @@ Notes and lessons from the Clojure programming language.
 
 - [Leiningen](https://leiningen.org/) is a project automation tool--package manage, build
     configurator, etc. It was easy to setup and start using.
-- The compilation errors are very poor Java stack traces.
+- The compilation errors are very poor Java stack traces. I hear the way to debug lisps is to
+    evaluate forms directly. Hm.
 - Probably due to the nature of the language, there are no errors when you (accidentally) redefine a
     function. Can see this being tricky.
 
