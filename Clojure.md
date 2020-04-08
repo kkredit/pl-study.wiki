@@ -10,6 +10,41 @@ Notes and lessons from the Clojure programming language.
 
 ### Types
 
+- Booleans
+  - `(boolean expr)` evaluates to `true` or `false`
+  - Only `false` and `nil` are falsey
+- Strings
+  - Literals; concatenated with `str`, formatted (like sprintf) with `format`
+  - Are actually vectors (at least, some seqable type) of characters
+- Integers
+  - Basically everything is expected
+  - `bigint`, or the `N` suffix for literals, is for very large numbers
+  - Fractions represented as ratios `4/3 = 4/3`, not 1
+- Lists
+  - Collections of objects
+  - Delared with `'(1 2 3)`
+  - Objects do not need to be of the same type `'(1 2 'a)`
+- Vectors
+  - More efficient than lists (Java vector class backed?)
+  - Delared with `[1 2 3]`
+  - Support Java interop, e.g. `.indexOf [1 2 3] 3`
+  - Like lists, objects do not need to be of the same type `[1 2 'a]`
+- Sets
+  - Collections of unique values
+  - Order is not maintained
+  - Delared with `#{1 2 3}`
+  - Can do set operations such as conj, disj, sort, contains?, subset?, and superset?
+  - Like lists and vectors, objects do not need to be of the same type `#{1 2 'a}`
+- Maps
+  - Key-value data stores
+  - Declared with `{:Apple "Mac" :Microsoft "Windows"}`
+- Sequences
+  - Effectively the "supertype", or "typeclass" of all collections types (more accurately, all
+      "seqable" types), including lists, vectors, sets, and maps.
+  - Sequences are the type for which familiar functional operations are implemented, like map,
+      reduce, iterate, take, take-while, doseq (like for/foreach), etc.
+  - Sequence functions all return sequences
+
 ### Variables
 
 - Declared with `let`
@@ -31,6 +66,52 @@ Notes and lessons from the Clojure programming language.
   - `case` uses pattern matching
   - `cond` is like case, but uses tests
   - Together, these are kind of like haskell's pattern matching and guards
+- For
+  - `for` is not for loops; that is `doseq`
+  - `for` is for list comprehensions! Similar to Haskell
+  - Syntax:
+    ```clj
+    (for [x [0 1 2 3 4 5]
+          :let [y (* x 3)]
+          :when (even? y)] ; or "while" to stop when predicate is not met
+       y)
+    ; Result: (0 6 12)
+    ```
+- Recursion
+  - Supported; use `recur` to specify tail recursion and prevent stack overflows
+  - `loop` is always used with `recur`, and is sued to specify the recursion point (by default, it
+      is the function itself)
+- Macros
+  - Allow definition of own syntax, control flow, and types (though you still won't get type
+      checking)
+  - `~@` "splices" a sequence into the enclosing syntax-quoted data structure. This occurs befor
+      evaluation of the enclosing structure, so can be used to manipulate code at runtime. Talk
+      about code-as-data!
+- Threading macros
+  - `->` the thread-first macro: "It's _first_ because it's passing down the evaluation of former
+      forms to the first argument of preceding forms." It turns
+    ```clj
+    (c (b (a [] 1) 2) 3)
+    ```
+    into
+    ```clj
+    (-> []
+      (a 1)
+      (b 2)  ; implicit (b {result of prev step} 2)
+      (c 3)) ; implicit (c {result of prev step} 3)
+    ```
+  - `->>` the thread-last macro: "It's _last_ because it's passing down the evaluation of former
+      forms to the last argument of preceding forms." It turns
+    ```clj
+    (c 3 (b 2 (a 1 [])))
+    ```
+    into
+    ```clj
+    (->> []
+      (a 1)
+      (b 2)  ; implicit (b 2 {result of prev step})
+      (c 3)) ; implicit (c 3 {result of prev step})
+    ```
 
 ### Functions
 
@@ -47,7 +128,15 @@ Notes and lessons from the Clojure programming language.
 
 ### Objects and Interfaces
 
+- Can use Java classes
+- `seqable` is essentially an interface for iterable items; it may have formal semantics and syntax,
+    though _Clojure By Example_ didn't get into it. It also may not, as Lisps are known for being
+    low on syntax
+
 ### Error Handling
+
+- Not much built into the language or type system, though I'm sure you can use functional patterns
+    to do it elegantly (it just won't be forced at compile time :( )
 
 ## Tooling
 
@@ -57,5 +146,15 @@ Notes and lessons from the Clojure programming language.
     evaluate forms directly. Hm.
 - Probably due to the nature of the language, there are no errors when you (accidentally) redefine a
     function. Can see this being tricky.
+- Notable VSCode extensions:
+  - Clojure (avli.clojure)
+  - Bracket Pair Colorizer 2 (coenraads.braket-pair-colorizer-2)
 
 ## Feel
+
+Very foreign, even from Haskell. The compiler is not your assistant. Instead, it seems, the way to
+debug is to evaluate forms directly. Good tooling is necessary for this style of development, and
+fortunately VSCode has good Clojure support, and the days are over when you had to use Emacs to
+efficiently develop a Lisp (though it's still probably the best).
+
+I miss strong types. The presence of type-oriented runtime errors makes me uncomfortable.
