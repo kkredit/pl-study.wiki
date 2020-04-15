@@ -44,6 +44,7 @@ Notes and lessons from the Clojure programming language.
   - Sequences are the type for which familiar functional operations are implemented, like map,
       reduce, iterate, take, take-while, doseq (like for/foreach), etc.
   - Sequence functions all return sequences
+- `into`: a function frequently used to convert between sequence types, e.g. `(into [] '(1 2))`
 
 ### Variables
 
@@ -63,9 +64,10 @@ Notes and lessons from the Clojure programming language.
       `if`
   - `when-let` is the `when` version of `if-let`
 - Case
-  - `case` uses pattern matching
+  - `case` uses pattern matching, BUT patterns must be compile time constants, and cannot be used
+      for binding
   - `cond` is like case, but uses tests
-  - Together, these are kind of like haskell's pattern matching and guards
+  - Together, these are kind of like haskell's pattern matching and guards (but lamer)
 - For
   - `for` is not for loops; that is `doseq`
   - `for` is for list comprehensions! Similar to Haskell
@@ -84,7 +86,7 @@ Notes and lessons from the Clojure programming language.
 - Macros
   - Allow definition of own syntax, control flow, and types (though you still won't get type
       checking)
-  - `~@` "splices" a sequence into the enclosing syntax-quoted data structure. This occurs befor
+  - `~@` "splices" a sequence into the enclosing syntax-quoted data structure. This occurs before
       evaluation of the enclosing structure, so can be used to manipulate code at runtime. Talk
       about code-as-data!
 - Threading macros
@@ -125,6 +127,7 @@ Notes and lessons from the Clojure programming language.
   - `%` is replaced with arguments; when multiple, `%1`, `%2`, etc
 - Curried by default
 - Supports closures
+- Must be defined above where they are used (is this the 1970s?)
 
 ### Objects and Interfaces
 
@@ -157,4 +160,15 @@ debug is to evaluate forms directly. Good tooling is necessary for this style of
 fortunately VSCode has good Clojure support, and the days are over when you had to use Emacs to
 efficiently develop a Lisp (though it's still probably the best).
 
-I miss strong types. The presence of type-oriented runtime errors makes me uncomfortable.
+I miss strong types. The presence of type-oriented runtime errors makes me uncomfortable. And the
+frustrating thing is that Clojure has types, because you get runtime errors like `ClassCastException
+java.lang.Boolean cannot be cast to clojure.lang.IFn` while debugging, you just can't check these
+types at compile-time. I know the Clojure development workflow is REPL-oriented instead of
+compile-oriented, but even when you create working code from the REPL workflow, to make sure things
+don't break, the inability to enforce types at compile time introduces the need for more testing,
+which is annoying.
+
+When developing the puzzle solution, of course I'm accidentally translating between different
+collection types. This ended up because I was mixing up `cons` and `conj`, and because `range`
+produces lists instead of vectors, implicitly creating lists for me, etc. And I'm getting null
+pointer exceptions...
