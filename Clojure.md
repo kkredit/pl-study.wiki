@@ -168,7 +168,11 @@ compile-oriented, but even when you create working code from the REPL workflow, 
 don't break, the inability to enforce types at compile time introduces the need for more testing,
 which is annoying.
 
-When developing the puzzle solution, of course I'm accidentally translating between different
-collection types. This ended up because I was mixing up `cons` and `conj`, and because `range`
-produces lists instead of vectors, implicitly creating lists for me, etc. And I'm getting null
-pointer exceptions...
+When developing the puzzle solution, I was accidentally translating between different collection
+types. This ended up because I was mixing up `cons` and `conj`, and because `range` produces lists
+instead of vectors, implicitly creating lists for me, etc. And I got null pointer exceptions--that's
+frustrating.
+
+In the end, I know the experience would have been much better with a complete development workflow
+and an experienced lisper beside me. I haven't wrestled with the language enough to appreciate its
+benefits. That said, I think I'll stick with the ML family of functional languages for a bit.

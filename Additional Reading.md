@@ -12,6 +12,8 @@ Other reading resources:
 - [Flow Charts of Programming Constructs](https://www.progsbase.com/blog/flow-charts-of-programming-language-constructs/)
 - [Fearless Concurrency: Clojure, Rust, Pony, Erlang, and Dart](https://sites.google.com/a/athaydes.com/renato-athaydes/posts/fearlessconcurrencyhowclojurerustponyerlanganddartletyouachievethat)
 - [Functional Thinking: IBM Blog Series](https://www.ibm.com/developerworks/java/library/j-ft5/index.html)
+- [Erlang and Distributed Systems](https://corecursive.com/012-erlang-and-distributed-systems-with-steven-proctor/)
+- [Grokking Simplicity](https://www.manning.com/books/grokking-simplicity)
 
 ## Learn X in Y Minutes
 
@@ -39,6 +41,7 @@ Other reading resources:
     - Refine the algebra
     - Organize behaviors into modules
     - Think of compositionality
+- [Gene Kim and Clojure](https://www.functionalgeekery.com/episode-128-gene-kim/)
 
 ## Go
 
@@ -71,6 +74,7 @@ Other reading resources:
 - [Option (in Rust) vs Maybe (in Haskell)](https://notes.iveselov.info/cheatsheet-rust-option-vs-haskell-maybe)
 - [Secure Rust Guide](https://anssi-fr.github.io/rust-guide/)
 - [App Architecture in Rust](https://dpc.pw/how-i-structure-my-apps-in-rust-and-other-languages)
+- [Error Handling in Rust](http://sled.rs/errors)
 
 ## Clojure
 
