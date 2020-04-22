@@ -128,7 +128,7 @@ Notes and lessons from the Haskell programming language.
 - Install process is trivial on Ubuntu
 - Haskell "stack" seems to be the package manager for Haskell modules
   - Install process is broken! [link](https://docs.haskellstack.org/en/stable/install_and_upgrade/)
-- Debugging is not intuitive coming from imperitive languages, though `trace` is quite helpful
+- Debugging is not intuitive coming from imperative languages, though `trace` is quite helpful
   - Example:
     ```haskell
     myfun a b | trace ("myfun " ++ show a ++ " " ++ show b) False = undefined
